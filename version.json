@@ -1,7 +1,7 @@
 {
   "Atmosphere": {
-    "version": "1.12.2",
-    "tag": "1.12.2"
+    "version": "1.12.3",
+    "tag": "1.12.3"
   },
   "Hekate": {
     "version": "6.5.5",
@@ -12,8 +12,8 @@
     "tag": "v1.6.3.0-7d00ac2"
   },
   "fusee": {
-    "version": "1.12.2",
-    "tag": "1.12.2"
+    "version": "1.12.3",
+    "tag": "1.12.3"
   },
   "Lockpick_RCM": {
     "version": "1.9.20",
@@ -108,8 +108,8 @@
     "tag": "rewrite-prerelease"
   },
   "sphaira": {
-    "version": "1.1.2",
-    "tag": "1.1.2"
+    "version": "1.1.3",
+    "tag": "1.1.3"
   },
   "hbmenu": {
     "version": "3.6.1",
